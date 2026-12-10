@@ -1,0 +1,3 @@
+# app-ads.txt — Mochi Plink (Asigam30)
+# Cuando crees tu cuenta de Google AdMob (Paso 4), sustituye el comentario de abajo por tu línea oficial:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
